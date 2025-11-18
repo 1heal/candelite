@@ -1,0 +1,53 @@
+{
+  "analysis_timestamp": "2025-11-19 02:52:00",
+  "market_overview": "Les principaux indices américains reculent légèrement (-0.83% à -1.07%) malgré des niveaux proches de leurs sommets historiques, dans un contexte de spéculation sur le prochain président de la Fed et de tensions sur les actifs liés aux politiques monétaires. L’or se consolide près de ses records tandis que l’EUR/USD stagne autour de 1.16, reflétant une prudence sur les devises.",
+  "assets_analysis": {
+    "^DJI": {
+      "current_trend": "BAISSIER À COURT TERME, HAUSSIER À MOYEN TERME",
+      "technical_signals": ["Prix sous MM20 et MM50", "RSI à ~45 (neutre-baissier)", "Proche de résistance historique à 48431"],
+      "news_impact": "La déclaration de Trump sur le prochain président de la Fed crée de l’incertitude. Un candidat hawkish pourrait freiner les marchés actions.",
+      "trading_signal": "NEUTRE",
+      "confidence_score": 6,
+      "entry_price": 45500.00,
+      "stop_loss": 44800.00,
+      "take_profit": 47500.00,
+      "reasoning": "Le Dow reste bien soutenu par son canal haussier de moyen terme, mais les prix ont corrigé récemment. Attendre une stabilisation technique ou une impulsion claire avant d’entrer."
+    },
+    "^GSPC": {
+      "current_trend": "BAISSIER À COURT TERME",
+      "technical_signals": ["Prix en retrait depuis ATH (6920)", "RSI à ~43", "Volume en hausse sur baisse = pression vendeuse"],
+      "news_impact": "La perspective d’un resserrement monétaire prolongé affecte la valorisation des actifs risqués comme le S&P 500.",
+      "trading_signal": "VENTE",
+      "confidence_score": 7,
+      "entry_price": 6600.00,
+      "stop_loss": 6720.00,
+      "take_profit": 6400.00,
+      "reasoning": "Le S&P montre une faiblesse relative avec rejet sous ses moyennes mobiles. La dynamique technique et l’incertitude autour de la Fed justifient une position courte tactique."
+    },
+    "EURUSD=X": {
+      "current_trend": "SIDEWAYS",
+      "technical_signals": ["Confiné entre 1.02 et 1.19 sur 52 semaines", "Actuellement au milieu du range (1.16)", "MACD plat"],
+      "news_impact": "Les anticipations divergentes entre BCE et Fed maintiennent la paire en équilibre. Aucune impulsion claire sans données macro majeures.",
+      "trading_signal": "NEUTRE",
+      "confidence_score": 5,
+      "entry_price": 1.1600,
+      "stop_loss": 1.1450,
+      "take_profit": 1.1800,
+      "reasoning": "L’EUR/USD manque de catalyseurs. Attendre une cassure claire au-dessus de 1.1750 ou en dessous de 1.1450 pour confirmer une tendance."
+    },
+    "GC=F": {
+      "current_trend": "HAUSSIER STRUCTUREL, CONSOLIDATION À COURT TERME",
+      "technical_signals": ["Proche du plus haut historique (4358)", "RSI en zone neutre (~55)", "Support majeur vers 3950-4000"],
+      "news_impact": "L’or bénéficie du climat d’incertitude politique (changement à la Fed) et de la demande refuge face aux tensions géopolitiques et monétaires.",
+      "trading_signal": "ACHAT",
+      "confidence_score": 8,
+      "entry_price": 4050.00,
+      "stop_loss": 3980.00,
+      "take_profit": 4300.00,
+      "reasoning": "L’or conserve une dynamique haussière fondamentale. Correction saine dans un marché à long terme soutenu par la demande institutionnelle et de sécurité."
+    }
+  },
+  "key_risk_factors": ["Changement imprévu de politique monétaire par la Fed", "Volatilité accrue liée aux annonces politiques de Trump", "Réaction brutale des marchés à l’expiration de lock-up d’actifs (ex: CATL)"],
+  "overall_sentiment": "PRUDENT",
+  "portfolio_recommendation": "Exposition modérée à l’or (40%), neutre sur indices actions (30%), liquidités tactiques (20%), attente sur EUR/USD (10%)."
+}

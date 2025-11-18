@@ -1,0 +1,101 @@
+Tu es un expert en trading de dérivés avec 15 ans d'expérience. Analyse ces données marché et fournis des recommandations de trading précises.
+
+📊 DONNÉES MARCHÉ ACTUELLES:
+
+🔹 Dow Jones (^DJI):
+   • Prix: $46091.74
+   • Variation: -1.07%
+   • Volume: 598,046,560
+   • 52 semaines: $36611.78 - $48431.57
+
+🔹 S&P 500 (^GSPC):
+   • Prix: $6617.32
+   • Variation: -0.83%
+   • Volume: 3,291,906,000
+   • 52 semaines: $4835.04 - $6920.34
+
+🔹 EUR/USD (EURUSD=X):
+   • Prix: $1.16
+   • Variation: -0.09%
+   • Volume: 0
+   • 52 semaines: $1.02 - $1.19
+
+🔹 Gold (GC=F):
+   • Prix: $4067.40
+   • Variation: -0.17%
+   • Volume: 229,049
+   • 52 semaines: $2582.10 - $4358.00
+
+
+
+📰 ACTUALITÉS FINANCIÈRES RÉCENTES:
+
+1. Trump Says He Thinks He Knows Choice for Fed Chair
+   📝 President Donald Trump said he thinks he's identified his choice to be the next chair of the Federal Reserve. “I think I already know my choice,” Trump told reporters in the Oval Office on Tuesday, wi...
+   🔗 https://www.bloomberg.com/news/videos/2025-11-18/trump-says-he-thinks-he-knows-choice-for-fed-chair-video
+
+2. Foreign Holdings of US Treasuries Near Record High in September
+   📝 Overseas holdings of US Treasuries retreated somewhat in September after notching a fresh record high in August, with the UK paring back its stockpile and Japan’s climbing to its highest in more than ...
+   🔗 https://www.bloomberg.com/news/articles/2025-11-18/foreign-holdings-of-us-treasuries-near-record-high-in-september
+
+3. CATL’s 92% Rally in Hong Kong Faces Threat From Lockup Expiry
+   📝 Shares of Contemporary Amperex Technology Co. Ltd., up 92% since their listing in Hong Kong this May, are bracing for a crucial test as selling restrictions on early investors expire on Wednesday....
+   🔗 https://www.bloomberg.com/news/articles/2025-11-18/catl-s-92-rally-in-hong-kong-faces-threat-from-lockup-expiry
+
+
+
+📋 TÂCHES D'ANALYSE REQUISES:
+
+1. ANALYSE TECHNIQUE pour chaque actif:
+   - Identification de la tendance (Haussière/Baissière/Sideways)
+   - Niveaux de support et résistance clés
+   - Signaux techniques (RSI, MACD, Moyennes mobiles)
+
+2. IMPACT DES ACTUALITÉS:
+   - Comment les news affectent chaque marché
+   - Sentiment général du marché
+   - Risques géopolitiques ou économiques
+
+3. RECOMMANDATIONS TRADING pour chaque actif:
+   - Signal: ACHAT / VENTE / NEUTRE
+   - Niveau d'entrée précis
+   - Stop-loss de protection
+   - Take-profit cible
+   - Score de confiance (1-10)
+
+4. ANALYSE DES RISQUES:
+   - Facteurs de risque principaux
+   - Volatilité attendue
+   - Horizon temporel recommandé
+
+⚠️ FORMAT DE RÉPONSE EXIGÉ (JSON uniquement):
+
+{
+  "analysis_timestamp": "2024-01-15 14:30:00",
+  "market_overview": "Résumé concis du contexte de marché",
+  "assets_analysis": {
+    "^DJI": {
+      "current_trend": "HAUSSIER/BAISSIER/SIDEWAYS",
+      "technical_signals": ["Signal1", "Signal2"],
+      "news_impact": "Impact spécifique des actualités",
+      "trading_signal": "ACHAT/VENTE/NEUTRE",
+      "confidence_score": 8,
+      "entry_price": 35000.50,
+      "stop_loss": 34800.00,
+      "take_profit": 35500.00,
+      "reasoning": "Justification détaillée basée sur technique et fondamentaux"
+    },
+    "^GSPC": {...},
+    "EURUSD=X": {...},
+    "GC=F": {...}
+  },
+  "key_risk_factors": ["Risque1", "Risque2", "Risque3"],
+  "overall_sentiment": "OPTIMISTE/PRUDENT/RISK_OFF",
+  "portfolio_recommendation": "Allocation recommandée entre les actifs"
+}
+
+🎯 IMPORTANT: 
+- Sois précis dans les niveaux de prix
+- Justifie chaque recommandation
+- Prends en compte le contexte macroéconomique
+- Réponds UNIQUEMENT avec le JSON, sans texte supplémentaire
